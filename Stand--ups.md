@@ -20,3 +20,10 @@ Deze keer ben ik in plaats van een standup te houden met een hele groep persoonl
 ## 7-10-2022
 Vandaag ben ik issues gaan inschieten bij members van squad A:
 
+<img width="600" alt="Schermafbeelding 2022-10-13 om 21 53 24" src="https://user-images.githubusercontent.com/90189750/195696304-e20433cb-ec6d-414d-bbcf-57f2dfb5fb0f.png">
+
+
+<img width="600" alt="Schermafbeelding 2022-10-13 om 21 53 45" src="https://user-images.githubusercontent.com/90189750/195696367-c559bbbd-9ae9-4659-bedb-d151d1bf4dcf.png">
+
+
+<img width="600" alt="Schermafbeelding 2022-10-13 om 21 56 11" src="https://user-images.githubusercontent.com/90189750/195696818-55027fd8-6f8b-4dcb-9465-bdbbf7840796.png">
