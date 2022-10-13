@@ -33,3 +33,5 @@ Vandaag ben ik issues gaan inschieten bij members van squad A:
 Another day another standup. Vandaag ben ik weer individueel langs geweest bij de 1e jaars voor een standup. De studenten zijn bezig met de laatste dingen voor hun project. Ik heb 1 iemand geholpen die iets met grid aan het proberen was. Ik heb hem laten zien hoe dit ook met flex kan. Voor de rest geen problemen
 
 ## 12-10-2022
+
+Vandaag heb ik voor de laatste keer een standup gehouden. Ik ben langs geweest bij 3 studenten
