@@ -27,3 +27,7 @@ Vandaag ben ik issues gaan inschieten bij members van squad A:
 
 
 <img width="600" alt="Schermafbeelding 2022-10-13 om 21 56 11" src="https://user-images.githubusercontent.com/90189750/195696818-55027fd8-6f8b-4dcb-9465-bdbbf7840796.png">
+
+## 10-10-2022
+
+
