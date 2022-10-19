@@ -35,7 +35,7 @@ Ik heb samen gezeten en naar de code van de 1e jaars gekeken. Daar vielen mij ee
 
 ## 10-10-2022
 
-Another day another standup. Vandaag ben ik weer individueel langs geweest bij de 1e jaars voor een standup. De studenten zijn bezig met de laatste dingen voor hun project. Ik heb 1 iemand geholpen die iets met grid aan het proberen was. Ik heb hem laten zien hoe dit ook met flex kan. Voor de rest geen problemen
+Another day another standup. Vandaag ben ik weer individueel langs geweest bij de 1e jaars voor een standup. De studenten zijn bezig met de laatste dingen voor hun project. Ik heb 1 iemand geholpen die iets met grid aan het proberen was. Ik heb hem laten zien hoe dit ook met flex kan. Verder zat hij vast omdat zijn css het niet leek te doen. Dit kwam uiteindelijk doordat zijn autosave niet goed aan stond. Voor de rest geen problemen.
 
 ## 12-10-2022
 
