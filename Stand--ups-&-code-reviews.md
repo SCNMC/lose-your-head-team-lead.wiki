@@ -28,6 +28,11 @@ Vandaag ben ik issues gaan inschieten bij members van squad A:
 
 <img width="600" alt="Schermafbeelding 2022-10-13 om 21 56 11" src="https://user-images.githubusercontent.com/90189750/195696818-55027fd8-6f8b-4dcb-9465-bdbbf7840796.png">
 
+
+Ik heb samen gezeten en naar de code van de 1e jaars gekeken. Daar vielen mij een aantal dingen op. Iemand had veel divs gebruikt waar makkelijk bijvoorbeeld een section gebruikt had kunnen worden. Om beter te begrijpen waarom hij divs had gebruikt heb ik hem dat ook gevraagd. Hij had namelijk veel code van internet gehaald (html & css). Ik heb hem uitgelegd dat code gebruiken als referentie niet slecht is mits je begrijpt wat de code doet. Ook dat bij het gebruiken van divs het belangrijk is dat de div een waarde heeft en geen betekenisloze waarde heeft. 
+
+
+
 ## 10-10-2022
 
 Another day another standup. Vandaag ben ik weer individueel langs geweest bij de 1e jaars voor een standup. De studenten zijn bezig met de laatste dingen voor hun project. Ik heb 1 iemand geholpen die iets met grid aan het proberen was. Ik heb hem laten zien hoe dit ook met flex kan. Voor de rest geen problemen
