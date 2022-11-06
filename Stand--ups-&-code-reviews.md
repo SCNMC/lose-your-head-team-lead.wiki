@@ -39,4 +39,4 @@ Another day another standup. Vandaag ben ik weer individueel langs geweest bij d
 
 ## 12-10-2022
 
-Vandaag heb ik voor de laatste keer een standup gehouden. Ik ben langs geweest bij 3 studenten
+Vandaag heb ik voor de laatste keer een standup gehouden. Ik ben langs geweest bij 3 studenten. Omdat ze voornamelijk bezig waren met de laatste dingen voor de opleveringen was er geen behoeft aan hulp.
